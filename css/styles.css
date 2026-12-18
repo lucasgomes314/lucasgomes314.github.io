@@ -11211,3 +11211,101 @@ body {
     margin-right: auto;
 }
 
+/* ==========================
+   PERSONNALISATION DU CV
+========================== */
+
+/* Bannière */
+.cv-header {
+    height: auto;
+    min-height: 55vh;
+    padding: 10rem 0 5rem;
+}
+
+.cv-header h1 {
+    font-size: 4rem;
+    letter-spacing: 0.3rem;
+}
+
+.cv-header h2 {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Fond général du CV */
+.cv-content {
+    background-color: #161616;
+    color: #d1d1d1;
+    padding: 5rem 0;
+}
+
+/* Sections */
+.cv-section {
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #444;
+}
+
+.cv-section h2 {
+    color: #64a19d;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.cv-section h3 {
+    color: white;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.cv-section p,
+.cv-section li {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.cv-section ul {
+    padding-left: 1.5rem;
+}
+
+/* Éléments du CV */
+.cv-item {
+    margin-bottom: 2rem;
+}
+
+.cv-date {
+    color: #64a19d;
+    font-weight: bold;
+}
+
+/* Pied de page */
+.cv-footer {
+    background-color: #000;
+    color: #999;
+    padding: 3rem 0;
+    font-size: 0.9rem;
+}
+
+/* Adaptation téléphone */
+@media (max-width: 768px) {
+
+    .cv-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .cv-header h2 {
+        font-size: 1rem;
+    }
+
+    .cv-content {
+        padding: 3rem 0;
+    }
+
+    .cv-section h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
