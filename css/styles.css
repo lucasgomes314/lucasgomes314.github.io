@@ -11205,7 +11205,7 @@ body {
 .profil-texte {
     color: #bdbdbd;
     font-size: 12px;
-    text-align: center;
+    text-align: left;
     max-width: 850px;
     margin: auto;
 }
