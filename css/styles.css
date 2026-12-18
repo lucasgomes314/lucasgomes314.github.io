@@ -11207,6 +11207,7 @@ body {
     font-size: 12px;
     text-align: left;
     max-width: 850px;
-    margin: auto;
+    margin-left: 0;
+    margin-right: auto;
 }
 
